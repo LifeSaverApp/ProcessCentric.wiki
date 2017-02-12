@@ -11,7 +11,7 @@ Heroku link @ https://processcentric.herokuapp.com/
 
 This request updates the health profile value for the user with the personid and compares it with the goal value set.
 
-[Try](https://processcentric.herokuapp.com/updateHP)
+[Try](https://processcentric.herokuapp.com/introsde/processCentric/updateHP)
 
 Body Request e.g:
 
@@ -23,7 +23,7 @@ Body Request e.g:
 
 This request updates the value of the goal (sleep, step, water) and uses JSON.
 
-[Try](https://processcentric.herokuapp.com/updateGoal)
+[Try](https://processcentric.herokuapp.com/introsde/processCentric/updateGoal)
 
 Body Request e.g:
 
@@ -35,7 +35,7 @@ Body Request e.g:
 
 Fetches random quote from Quoteondesign API and uses JSON.
 
-[Try](https://processcentric.herokuapp.com/getQuote)
+[Try](https://processcentric.herokuapp.com/introsde/processCentric/getQuote)
 
 Response e.g:
 
@@ -52,7 +52,7 @@ Response e.g:
 
 Fetches random quote from Foresmatic API and uses JSON.
 
-[Try](https://processcentric.herokuapp.com/getQuote2)
+[Try](https://processcentric.herokuapp.com/introsde/processCentric/getQuote2)
 
 Response e.g:
 ```
