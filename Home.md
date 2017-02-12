@@ -7,7 +7,7 @@ The Process Centric layer redirect the request to the proper underlying service 
 Heroku link @ https://processcentric.herokuapp.com/
 
 ## Service Endpoints
-1. PUT /introsde/processCentric/updateHP
+1.PUT /introsde/processCentric/updateHP
 
 This request updates the health profile value for the user with the personid and compares it with the goal value set.
 
@@ -19,7 +19,7 @@ Body Request e.g:
  { "measureName": "step", "value": "5000" }
 ```
 
-2. PUT /introsde/processCentric/updateGoal
+2.PUT /introsde/processCentric/updateGoal
 
 This request updates the value of the goal (sleep, step, water) and uses JSON.
 
@@ -31,7 +31,7 @@ Body Request e.g:
  { "type": "sleep", "value": 10, "idGoal": 3 }
 ```
 
-3. GET /introsde/processCentric/getQuote
+3.GET /introsde/processCentric/getQuote
 
 Fetches random quote from Quoteondesign API and uses JSON.
 
@@ -48,7 +48,7 @@ Response e.g:
 }
 ```
 
-4. GET /introsde/processCentric/getQuote2
+4.GET /introsde/processCentric/getQuote2
 
 Fetches random quote from Foresmatic API and uses JSON.
 
