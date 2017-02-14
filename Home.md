@@ -16,7 +16,7 @@ This request updates the health profile value for the user with the personid and
 Body Request e.g:
 
 ```
- { "measureName": "step", "value": "5000" }
+ { "measureName": "sleep", "value": "6" }
 ```
 
 ### 2. PUT /introsde/processCentric/updateGoal
